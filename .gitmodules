@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "clusta"]
+	path = clusta
+	url = https://github.com/karunaredz/clusta
 [submodule "stratifyR"]
 	path = stratifyR
 	url = https://github.com/karunaredz/stratifyr
